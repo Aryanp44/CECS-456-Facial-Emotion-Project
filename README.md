@@ -6,3 +6,5 @@ For my CECS 456 project, I'm building a convolutional neural network (CNN) in Py
 
 I used the [FER-2013 dataset](https://www.kaggle.com/datasets/msambare/fer2013) on Kaggle
 
+Project Report can be found [here](Project_Report.pdf)
+
